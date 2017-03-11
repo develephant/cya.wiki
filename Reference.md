@@ -25,9 +25,5 @@ In addition to the keys listed above, the following keys are auto-generated:
 |`year`|Using `new Date()`|
 
 
-## Detailed Usage
-
-## Contributing
-
 &copy; 2017 develephant
 
