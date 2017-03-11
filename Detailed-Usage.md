@@ -36,7 +36,7 @@ cya -l Apache-2.0
 
 You can also, as a final option, put a `cya` object key in your __package.json__ and run `cya`:
 
-```json
+```
 ...
 
 "cya": {
