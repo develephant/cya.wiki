@@ -28,9 +28,25 @@ If the package is "scoped" then the `program` key is the last part of the path:
 
 `@develephant/program -> program`
 
+#### install
+
+If the __package.json__ contains a `bin` key, then the README "install" output will change:
+
+_With `bin` key:_
+
+```
+npm i name --global
+```
+
+_Without `bin` key:_
+
+```
+npm i name --save
+```
+
 #### bin
 
-If the __package.json__ contains a `bin` key, then the usage output will change:
+If the __package.json__ contains a `bin` key, then the README "usage" output will change:
 
 _With `bin` key:_
 
