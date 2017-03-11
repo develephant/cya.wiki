@@ -1,8 +1,8 @@
 # Overrides
 
-## CLI
+You can override any of the keys from the command line or __package.json__.
 
-You can override any of the keys from the command line:
+## CLI
 
 ## `-a` `--author`
 
