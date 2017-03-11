@@ -20,6 +20,8 @@ In addition to the keys listed above, the following keys are auto-generated:
 |`program`|A short package name derived from the package `name` key|
 |`year`|Using `new Date()`|
 
+### Special Considerations
+
 
 &copy; 2017 develephant
 
