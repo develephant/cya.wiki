@@ -41,11 +41,13 @@ You can also, as a final option, put a `cya` object key in your __package.json__
 
 "cya": {
   "author": "The copyright holder",
-  "description: "A cool program",
+  "description: "An old program.",
   "year": "2014",
   "program": "MyProgram"
 },
 
 ...
 ```
+
+> CLI arguments will override any __package.json__ keys.
 
