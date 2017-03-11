@@ -31,3 +31,21 @@ Override the __package.json__ license SPDX.
 ```
 cya -l Apache-2.0
 ```
+
+## package.json
+
+You can also, as a final option, put a `cya` object key in your __package.json__ and run `cya`:
+
+```json
+...
+
+"cya": {
+  "author": "The copyright holder",
+  "description: "A cool program",
+  "year": "2014",
+  "program": "MyProgram"
+},
+
+...
+```
+
