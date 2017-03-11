@@ -22,6 +22,29 @@ In addition to the keys listed above, the following keys are auto-generated:
 
 ### Special Considerations
 
+#### scope
+
+If the package is "scoped" then the `program` key is the last part of the path:
+
+`@develephant/program -> program`
+
+#### bin
+
+If the __package.json__ contains a `bin` key, then the usage output will change:
+
+_With `bin` key:_
+
+```
+program [ARGS]
+```
+
+__Without `bin` key:__
+
+```
+const program = require('name')
+```
+
+
 
 &copy; 2017 develephant
 
