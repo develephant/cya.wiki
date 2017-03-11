@@ -1,8 +1,4 @@
-# `cya`
-
-_Pretty markdown license generation from your package.json_
-
-## How It Works
+# How It Works
 
 `cya` looks at the internals of your projects __package.json__ and attempts to derive values needed for the license Markdown templates.
 
