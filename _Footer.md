@@ -1,1 +1,1 @@
-%copy; 2017 develephant
+&copy; 2017 develephant
