@@ -60,7 +60,4 @@ __Without `bin` key:__
 const program = require('name')
 ```
 
-
-
-&copy; 2017 develephant
-
+^_^
