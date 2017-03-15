@@ -35,13 +35,13 @@ If the __package.json__ contains a `bin` key, then the README "install" output w
 _With `bin` key:_
 
 ```
-npm i name --global
+npm i -g name
 ```
 
 _Without `bin` key:_
 
 ```
-npm i name --save
+npm i -S name
 ```
 
 #### bin
